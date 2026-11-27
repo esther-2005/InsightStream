@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.streamlit/secrets.toml
+.DS_Store
+
+# Do not upload private datasets
+data/
+datasets/
+*.xlsx
+*.xls
+*.csv
