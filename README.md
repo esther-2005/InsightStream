@@ -1,41 +1,125 @@
-# Autonomous Data Analyst (Starter)
+# Autonomous Data Analyst 📊
 
-A local Streamlit app that accepts CSV/Excel files and automatically performs:
-- Dataset overview and preview
-- Data quality checks (missing values, duplicates, data types)
-- Descriptive statistics
-- Category frequency analysis
-- Histograms and box plots
+An automated data analytics dashboard built using Python, Pandas, Plotly, and Streamlit.
+
+This application transforms uploaded CSV and Excel datasets into meaningful analytical insights through automated exploratory data analysis, interactive visualizations, data quality checks, and report generation.
+
+## 🚀 Project Overview
+
+The Autonomous Data Analyst helps users understand their datasets without manually performing every step of exploratory data analysis.
+
+Users can upload a dataset and explore its structure, statistical properties, patterns, and potential data quality issues through an interactive dashboard.
+
+## ✨ Features
+
+- Dataset upload (CSV and Excel)
+- Dataset overview and data preview
+- Missing value analysis
+- Duplicate record detection
+- Data type identification
+- Descriptive statistical analysis
+- Categorical data analysis
+- Numerical distribution analysis
+- Interactive histograms and box plots
 - Correlation heatmap
-- Monthly trend analysis when date + numeric columns exist
-- Group/region comparisons
-- IQR outlier scan
-- Downloadable Markdown report and CSV
+- Time-based trend analysis
+- Regional and category comparisons
+- IQR-based outlier detection
+- Automatically generated analytical findings
+- Downloadable Markdown report
+- Downloadable CSV dataset
 
-## Run locally
+## 🛠️ Technologies Used
 
-1. Install Python 3.10 or newer.
-2. Open a terminal in this folder.
-3. Create a virtual environment (recommended):
+- Python
+- Pandas
+- NumPy
+- Plotly
+- Streamlit
+- Tabulate
 
-   Windows:
-   `py -m venv .venv`
-   `.venv\Scripts\activate`
+## 📂 Project Structure
 
-   macOS/Linux:
-   `python3 -m venv .venv`
-   `source .venv/bin/activate`
+```text
+autonomous-data-analyst/
+│
+├── app.py
+├── requirements.txt
+├── README.md
+└── .gitignore
+```
 
-4. Install dependencies:
-   `pip install -r requirements.txt`
+## ⚙️ Installation and Setup
 
-5. Run:
-   `streamlit run app.py`
+### 1. Clone the repository
 
-6. The app opens in your browser. Upload a CSV or Excel file.
+```bash
+git clone https://github.com/YOUR_USERNAME/autonomous-data-analyst.git
+```
 
-## Notes
-- This is a portfolio-ready starter, not a fully autonomous enterprise analyst.
-- It does not infer every business definition or guarantee a report for every dataset.
-- Review findings before making business decisions.
-- Original data is not overwritten; outliers are flagged, not automatically removed.
+### 2. Navigate to the project directory
+
+```bash
+cd autonomous-data-analyst
+```
+
+### 3. Create a virtual environment
+
+```bash
+python -m venv .venv
+```
+
+### 4. Activate the environment
+
+Windows:
+
+```bash
+.venv\Scripts\activate
+```
+
+### 5. Install dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+### 6. Run the application
+
+```bash
+streamlit run app.py
+```
+
+The application will open in your browser.
+
+## 📊 How It Works
+
+1. Upload a CSV or Excel dataset.
+2. The application automatically examines the dataset.
+3. Data quality checks and statistical summaries are generated.
+4. Interactive charts help identify distributions, relationships, and trends.
+5. Group comparisons reveal differences across categories or regions.
+6. Analytical findings and downloadable outputs are provided.
+
+## 🔍 Analytical Approach
+
+The application uses descriptive statistics, correlation analysis, time-based aggregation, categorical comparisons, and IQR-based outlier detection.
+
+Outliers are flagged for investigation rather than automatically removed.
+
+## 🎯 Project Objective
+
+To simplify exploratory data analysis and make data insights more accessible through an interactive and automated analytical workflow.
+
+## 📌 Current Status
+
+Version 1.0 — Automated EDA and reporting dashboard.
+
+Future enhancements may include AI-generated explanations, forecasting, anomaly detection, advanced machine learning, and PDF report generation.
+
+## 👩‍💻 Author
+
+Devadharshini Esther
+
+GitHub: https://github.com/esther-2005
+
+LinkedIn: https://linkedin.com/in/devadharshini-esther-275a11282
